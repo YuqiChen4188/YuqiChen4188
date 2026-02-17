@@ -8,7 +8,6 @@ Here are some ideas to get you started:
 🔬 Focus:
 - Agentic LLM systems & RL for language agents  
 - Test-time scaling & verification  
-- Multimodal / video foundation models  
 - Trustworthy & safe AI
 
 🌐 https://yuqichen4188.github.io  
